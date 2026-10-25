@@ -32,7 +32,8 @@
   },
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "19:00"},
-    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"}
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "17:00"}
   ],
   "sameAs": ["https://www.instagram.com/stylezzby_kam/"],
   "paymentAccepted": "Cash, e-transfer"
@@ -606,7 +607,7 @@ h2 {
       <div class="menu-group">
         <h3>Kids</h3>
         <ul>
-          <li><span class="item-name">Kids natural styles</span><span class="item-price">$60-80</span></li>
+          <li><span class="item-name">Kids natural styles</span><span class="item-price">$60+</span></li>
           <li><span class="item-name">Kids box braids</span><span class="item-price">$100+</span></li>
           <li><span class="item-name">Kids knotless braids</span><span class="item-price">$120+</span></li>
         </ul>
@@ -614,9 +615,9 @@ h2 {
       <div class="menu-group">
         <h3>Wigs and finishing</h3>
         <ul>
-          <li><span class="item-name">Wig installation (closure or frontal)</span><span class="item-price">$90+ (closure).    $130+(frontal)</span></li>
+          <li><span class="item-name">Wig installation (closure or frontal)</span><span class="item-price">$90+ (closure).    $120+(frontal)</span></li>
           <li><span class="item-name">Wash and blow dry</span><span class="item-price">$40</span></li>
-          <li><span class="item-name">Takedown services (wash included, +$20 for small braids)</span><span class="item-price">$40+</span></li>
+          <li><span class="item-name">Takedown services (wash included)</span><span class="item-price">$50+</span></li>
         </ul>
       </div>
       <!-- airtable:menu:end -->
@@ -663,7 +664,7 @@ h2 {
       <!-- airtable:hours:start -->
       <div class="row"><dt>Monday to Friday</dt><dd>9am to 7pm</dd></div>
       <div class="row"><dt>Saturday</dt><dd>9am to 5pm</dd></div>
-      <div class="row"><dt>Sunday</dt><dd>Closed</dd></div>
+      <div class="row"><dt>Sunday</dt><dd>12pm to 5pm</dd></div>
       <!-- airtable:hours:end -->
     </dl>
   </section>
@@ -735,7 +736,7 @@ const SITE = {
   "hours": [
     {"days": "Monday to Friday", "open": "9am", "close": "7pm"},
     {"days": "Saturday", "open": "9am", "close": "5pm"},
-    {"days": "Sunday", "open": "", "close": ""}
+    {"days": "Sunday", "open": "12pm", "close": "5pm"}
   ],
   "payment": "Cash and e-transfer only",
   "booking": "No online booking. Call, text or message on Instagram to book.",
@@ -761,14 +762,14 @@ const SITE = {
       {"name": "Male braids", "price": "$60+"}
     ]},
     {"group": "Kids", "items": [
-      {"name": "Kids natural styles", "price": "$60-80"},
+      {"name": "Kids natural styles", "price": "$60+"},
       {"name": "Kids box braids", "price": "$100+"},
       {"name": "Kids knotless braids", "price": "$120+"}
     ]},
     {"group": "Wigs and finishing", "items": [
-      {"name": "Wig installation (closure or frontal)", "price": "$90+ (closure).    $130+(frontal)"},
+      {"name": "Wig installation (closure or frontal)", "price": "$90+ (closure).    $120+(frontal)"},
       {"name": "Wash and blow dry", "price": "$40"},
-      {"name": "Takedown services (wash included, +$20 for small braids)", "price": "$40+"}
+      {"name": "Takedown services (wash included)", "price": "$50+"}
     ]}
   ],
   "pricePendingLabel": "Message for price",
